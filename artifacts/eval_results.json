@@ -1,0 +1,9 @@
+{
+  "n_samples": 500,
+  "index_size": 44419,
+  "avg_search_latency_ms": 0.271,
+  "precision_at_5_articleType": 0.7992,
+  "precision_at_10_articleType": 0.7798,
+  "precision_at_5_subCategory": 0.9312,
+  "precision_at_10_subCategory": 0.9222
+}
